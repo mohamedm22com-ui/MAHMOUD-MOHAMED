@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Mahmoud Mohamed — Network Infrastructure & IT Specialist Portfolio">
+    <meta name="author" content="Mahmoud Mohamed">
+    <meta name="theme-color" content="#05070a">
+    <title>Mahmoud Mohamed | Network Infrastructure Specialist</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Mouse Ambient Light -->
+    <div class="cursor-glow"></div>
+
+    <!-- Background Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <div class="nav-wrap">
+        <nav class="nav">
+            <a href="#home" class="brand" style="display: inline-flex; align-items: center; gap: 6px; font-size: 1.6rem;">
+                <i class="bi bi-diagram-3-fill" style="color: #ffffff;"></i><span>.</span>
+            </a>
+            <div class="links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+                    <i class="bi bi-sun-fill"></i>
+                    <i class="bi bi-moon-stars-fill"></i>
+                </button>
+                <button class="menu-btn" id="menuBtn" aria-label="Open Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-cyber">
+            <div class="cyber-container">
+
+                <!-- LEFT COLUMN: TITLE & CODE BOX -->
+                <div class="cyber-left reveal">
+                    <div class="eyebrow">
+                        <span class="pulse"></span> SYSTEM ONLINE & READY
+                    </div>
+
+                    <h1 class="glitch-title">
+                        MAHMOUD<br>
+                        <span>MOHAMED</span>
+                    </h1>
+                    <p class="cyber-subtitle">NETWORK INFRASTRUCTURE | IT SPECIALIST</p>
+
+                    <!-- CODE SNIPPET BOX -->
+                    <div class="code-box">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <small># python /config</small>
+                        </div>
+                        <pre><code><span class="kwd">class</span> <span class="cls">NetworkEngine</span>:
+  <span class="kwd">def</span> <span class="func">__init__</span>(self):
+    self.track = <span class="str">"Network Infrastructure"</span>
+    self.cert = <span class="str">"CCNP Security & CCNA"</span>
+  <span class="kwd">if</span> (status == <span class="str">"Ready"</span>):
+    <span class="kwd">return</span> <span class="str">"Access Granted"</span></code></pre>
+                    </div>
+
+                    <div class="actions">
+                        <a href="#contact" class="btn primary">
+                            Let's Connect <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                        <a href="#skills" class="btn ghost">Explore Skills</a>
+                    </div>
+                </div>
+
+                <!-- CENTER COLUMN: SKILL BADGES -->
+                <div class="cyber-center reveal delay-1">
+                    <div class="skill-badge">
+                        <i class="bi bi-diagram-3-fill"></i>
+                        <span>NETWORKING (CCNA/CCNP)</span>
+                    </div>
+
+                    <div class="skill-badge">
+                        <i class="bi bi-terminal-fill"></i>
+                        <span>LINUX SYSTEMS</span>
+                    </div>
+
+                    <div class="skill-badge">
+                        <i class="bi bi-shield-lock-fill"></i>
+                        <span>NETWORK SECURITY</span>
+                    </div>
+
+                    <!-- VODAFONE BADGE WITH SVG LOGO -->
+                    <div class="skill-badge vodafone-badge">
+                        <img src="https://cdn.simpleicons.org/vodafone/E60000" alt="Vodafone Logo" class="vodafone-icon">
+                        <span>VODAFONE</span>
+                    </div>
+
+                    <div class="skill-badge">
+                        <i class="bi bi-database-fill"></i>
+                        <span>SQL DATABASES</span>
+                    </div>
+
+                    <div class="skill-badge">
+                        <i class="bi bi-code-square"></i>
+                        <span>C# & C++</span>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: PROFILE IMAGE & HUD OVERLAYS -->
+                <div class="cyber-right reveal delay-2">
+                    <div class="avatar-ring">
+                        <div class="avatar-wrapper">
+                            <img src="assets/profile.jpg" alt="Mahmoud Mohamed" class="cyber-avatar">
+                        </div>
+                        <div class="hud-tag top-right">
+                            <i class="bi bi-crosshair"></i> SECURE_HOST
+                        </div>
+                        <div class="hud-tag bottom-left">
+                            <i class="bi bi-activity"></i> ACTIVE
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section split">
+            <div class="section-label">01 / ABOUT</div>
+            <div class="content reveal">
+                <h2>Architecting & Managing <span>Network Infrastructure.</span></h2>
+                <p>I am Mahmoud Mohamed, a 4th-year student at the Faculty of Computers and Artificial Intelligence, Assiut National University, specializing in Network Infrastructure.</p>
+                <p>My technical focus centers around network administration, Linux system operation, routing and switching fundamentals, network security defenses, and structured database management.</p>
+            </div>
+        </section>
+
+        <!-- SKILLS & TOOLS SECTION -->
+        <section id="skills" class="section center-layout">
+            <div class="section-header-center reveal">
+                <span class="section-label">02 / SKILLS</span>
+                <h2>Tools & Technologies <span>I Master.</span></h2>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-card">
+                    <i class="bi bi-diagram-3"></i>
+                    <b>CCNA & CCNP Prep</b>
+                    <small>Routing, Switching & Security Protocols</small>
+                </div>
+                <div class="skill-card">
+                    <i class="bi bi-terminal"></i>
+                    <b>Linux Systems</b>
+                    <small>System & Server Administration</small>
+                </div>
+                <div class="skill-card">
+                    <i class="bi bi-shield-check"></i>
+                    <b>Network Security</b>
+                    <small>Infrastructure Defense & Access</small>
+                </div>
+                <div class="skill-card">
+                    <i class="bi bi-database"></i>
+                    <b>SQL & Databases</b>
+                    <small>Queries, Schema & Management</small>
+                </div>
+                <div class="skill-card">
+                    <i class="bi bi-code-slash"></i>
+                    <b>C# & C++</b>
+                    <small>Programming & Data Structures</small>
+                </div>
+                <div class="skill-card">
+                    <i class="bi bi-headset"></i>
+                    <b>Customer Experience</b>
+                    <small>Vodafone Support Specialist</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <section id="certifications" class="section center-layout">
+            <div class="section-header-center reveal">
+                <span class="section-label">03 / CERTIFICATIONS</span>
+                <h2>Verified <span>Credentials.</span></h2>
+            </div>
+            <div class="cert-grid reveal">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="bi bi-award-fill"></i></div>
+                    <div class="cert-info">
+                        <h3>CCNP Security SCOR (350-701) Prep</h3>
+                        <p class="issuer">NetRiders Academy — Instructor Ahmed Sultan</p>
+                        <p class="cert-id">Certification ID: <code>7ec1a7af25bc9c0d</code></p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+                    <div class="cert-info">
+                        <h3>Database Fundamentals</h3>
+                        <p class="issuer">Mahara-Tech (Information Technology Institute - ITI)</p>
+                        <p class="cert-id">Verification Code: <code>VYK1W7nvhV</code></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="section split">
+            <div class="section-label">04 / EXPERIENCE</div>
+            <div class="experience reveal">
+                <div class="exp-card vodafone-exp">
+                    <div class="exp-head">
+                        <div class="voda-brand">
+                            <img src="https://cdn.simpleicons.org/vodafone/E60000" alt="Vodafone Logo" class="vodafone-icon">
+                            <span>Vodafone</span>
+                        </div>
+                        <span class="tag">WORK EXPERIENCE</span>
+                    </div>
+                    <h3>Customer Support Specialist</h3>
+                    <p class="date">December 2025 — July 2026</p>
+                    <p class="desc">Enhanced effective communication, problem resolution skills, and technical adaptability in a high-pressure corporate environment.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section class="section split">
+            <div class="section-label">05 / EDUCATION</div>
+            <div class="content reveal">
+                <h2>Academic <span>Background.</span></h2>
+                <p><strong>Faculty of Computers and Artificial Intelligence</strong><br>Assiut National University</p>
+                <p>Network Infrastructure Track — Fourth Year</p>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section center-layout">
+            <div class="section-header-center reveal">
+                <span class="section-label">07 / PROJECTS</span>
+                <h2>Things <span>I've Built.</span></h2>
+            </div>
+            <div class="project-grid reveal">
+                <div class="project-card project-card-wide">
+                    <div class="project-icon"><i class="bi bi-database-fill-gear"></i></div>
+                    <div class="project-body">
+                        <span class="project-tag">MICROSOFT ACCESS</span>
+                        <h3>Football Club Management Database</h3>
+                        <p>A relational database built in Microsoft Access to manage football club data — players, teams, matches, and results — with linked tables, queries, and forms for fast data entry and reporting.</p>
+                        <div class="project-meta">
+                            <span><i class="bi bi-file-earmark-spreadsheet"></i> .accdb</span>
+                            <span><i class="bi bi-diagram-3"></i> Relational Design</span>
+                        </div>
+
+                        <!-- SCREENSHOT THUMBNAILS -->
+                        <div class="project-gallery">
+                            <button class="gallery-thumb" data-full="assets/screenshots/access-01-player-info.jpg" data-caption="Players Info — Form">
+                                <img src="assets/screenshots/access-01-player-info.jpg" alt="Players Info form">
+                                <span class="gallery-thumb-overlay"><i class="bi bi-arrows-fullscreen"></i></span>
+                            </button>
+                            <button class="gallery-thumb" data-full="assets/screenshots/access-02-player-ability.jpg" data-caption="Player Ability — Stats">
+                                <img src="assets/screenshots/access-02-player-ability.jpg" alt="Player ability stats form">
+                                <span class="gallery-thumb-overlay"><i class="bi bi-arrows-fullscreen"></i></span>
+                            </button>
+                            <button class="gallery-thumb" data-full="assets/screenshots/access-03-player-awards.jpg" data-caption="Player Awards">
+                                <img src="assets/screenshots/access-03-player-awards.jpg" alt="Player awards form">
+                                <span class="gallery-thumb-overlay"><i class="bi bi-arrows-fullscreen"></i></span>
+                            </button>
+                            <button class="gallery-thumb" data-full="assets/screenshots/access-04-players-list.jpg" data-caption="Players List — Subform">
+                                <img src="assets/screenshots/access-04-players-list.jpg" alt="Players list subform">
+                                <span class="gallery-thumb-overlay"><i class="bi bi-arrows-fullscreen"></i></span>
+                            </button>
+                            <button class="gallery-thumb" data-full="assets/screenshots/access-05-teams.jpg" data-caption="Teams — Squad View">
+                                <img src="assets/screenshots/access-05-teams.jpg" alt="Teams form">
+                                <span class="gallery-thumb-overlay"><i class="bi bi-arrows-fullscreen"></i></span>
+                            </button>
+                        </div>
+
+                        <a href="assets/foot_ball2.accdb" download class="btn primary project-download">
+                            <i class="bi bi-download"></i> Download Database (.accdb)
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LIGHTBOX -->
+            <div class="lightbox" id="lightbox">
+                <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+                <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+                <div class="lightbox-content">
+                    <img src="" alt="" id="lightboxImg">
+                    <p class="lightbox-caption" id="lightboxCaption"></p>
+                </div>
+                <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+            </div>
+
+            <!-- LIVE DATABASE VIEWER (placeholder until data is provided) -->
+            <div class="db-viewer reveal" id="dbViewer">
+                <div class="db-viewer-head">
+                    <h3><i class="bi bi-table"></i> Live Data Preview</h3>
+                    <input type="text" id="dbSearch" class="db-search" placeholder="Search players, teams...">
+                </div>
+                <div class="db-viewer-empty" id="dbEmpty">
+                    <i class="bi bi-hourglass-split"></i>
+                    <p>Live table preview coming soon — data export in progress.</p>
+                </div>
+                <div class="db-table-wrap" style="display:none;">
+                    <table class="db-table" id="dbTable">
+                        <thead><tr id="dbTableHead"></tr></thead>
+                        <tbody id="dbTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section cta reveal">
+            <div class="section-label">06 / CONTACT</div>
+            <h2>Let's build something <span>Extraordinary.</span></h2>
+            <div class="contact-buttons">
+                <a href="https://www.linkedin.com/in/m7moud-rashad" target="_blank" class="btn primary">
+                    LinkedIn <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://www.facebook.com/share/1Bgh7qXiqA/" target="_blank" class="btn ghost">
+                    Facebook <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/ma7moud_r_shoieb" target="_blank" class="btn ghost">
+                    Instagram <i class="bi bi-instagram"></i>
+                </a>
+                <a href="tel:01050751162" class="btn ghost">
+                    01050751162 <i class="bi bi-telephone"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <span>© 2026 Mahmoud Mohamed</span>
+        <span>Network Infrastructure Specialist</span>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
